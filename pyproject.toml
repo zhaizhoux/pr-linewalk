@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-linewalk"
+version = "0.1.0"
+description = "Locate unresolved GitHub review threads in your working tree."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["git", "github", "code-review", "cli"]
+
+[project.urls]
+Repository = "https://github.com/zhaizhoux/pr-linewalk"
+Issues = "https://github.com/zhaizhoux/pr-linewalk/issues"
+
+[project.scripts]
+pr-linewalk = "pr_linewalk:main"
+
+[tool.setuptools]
+py-modules = ["pr_linewalk"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
